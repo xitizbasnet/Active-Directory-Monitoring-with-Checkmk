@@ -794,41 +794,7 @@ Follow these recommendations:
 
 ---
 
-## 15. Suggested GitHub Repository Structure
-
-Use the following structure to keep the project organized and easy to reproduce.
-
-```text
-Active-Directory-Checkmk-Monitoring/
-│
-├── README.md
-│
-├── configs/
-│   ├── windows-agent/
-│   │   └── README.md
-│   │
-│   └── monitoring-rules/
-│       └── README.md
-│
-├── docs/
-│   ├── installation.md
-│   ├── windows-agent-setup.md
-│   ├── active-directory-services.md
-│   ├── event-log-monitoring.md
-│   ├── notifications.md
-│   └── troubleshooting.md
-│
-├── screenshots/
-│   ├── checkmk-dashboard.png
-│   ├── ad-domain-controller.png
-│   ├── windows-services.png
-│   ├── cpu-memory-monitoring.png
-│   └── security-event-monitoring.png
-│
-├── LICENSE
-│
-└── .gitignore
-```
+ 
 
 ### GitHub publishing recommendations
 
